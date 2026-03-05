@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureX - Твой путь в будущее</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>🚀 FutureX</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный экран -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Добро пожаловать в <span class="gradient-text">FutureX</span></h1>
+            <p class="hero-subtitle">Создаем технологии будущего уже сегодня</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Начать проект</button>
+                <button class="btn btn-secondary">Узнать больше</button>
+            </div>
+        </div>
+        <div class="hero-particles">
+            <canvas id="particles"></canvas>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Кто мы?</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Инновации</h3>
+                    <p>Мы используем самые передовые технологии для создания уникальных решений</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Точность</h3>
+                    <p>Каждый проект выполняется с максимальной точностью и вниманием к деталям</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>Скорость</h3>
+                    <p>Быстрая разработка без потери качества - наш главный принцип</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Web Development</h3>
+                    <p>Современные веб-приложения с использованием React, Vue.js и Node.js</p>
+                </div>
+                <div class="service-card">
+                    <h3>Mobile Apps</h3>
+                    <p>Нативные и кроссплатформенные приложения для iOS и Android</p>
+                </div>
+                <div class="service-card">
+                    <h3>AI & ML</h3>
+                    <p>Искусственный интеллект и машинное обучение для вашего бизнеса</p>
+                </div>
+                <div class="service-card">
+                    <h3>Blockchain</h3>
+                    <p>Децентрализованные решения и смарт-контракты</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь с нами</h2>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Сообщение" required></textarea>
+                    <button type="submit" class="btn btn-primary">Отправить</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p>hello@futurex.ru</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📱 Телефон</h3>
+                        <p>+7 (999) 123-45-67</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 FutureX. Все права защищены. 🚀</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
